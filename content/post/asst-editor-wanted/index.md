@@ -1,7 +1,7 @@
 ---
-title: 'NEJLT is looking for an executive editor'
+title: 'NEJLT is looking for an assistant editor'
 #subtitle: 'Create a beautifully simple website in under 10 minutes :rocket:'
-summary: "NEJLT is looking for one or more volunteers to act as executive editor for the journal."
+summary: "NEJLT is looking for one or more volunteers to act as assistant editor(s) for the journal."
 authors:
 - mbollmann
 #tags:
@@ -29,7 +29,7 @@ draft: false
 
 ---
 
-**NEJLT, the Northern European Journal of Language Technology, is looking for one or more volunteers to act as executive editor for the journal.**
+**NEJLT, the Northern European Journal of Language Technology, is looking for one or more volunteers to act as assistant editor for the journal.**
 
 - - -
 
@@ -39,7 +39,7 @@ The [motivation for NEJLT](/about/index.md#motivation) in its current form is, i
 
 ## Who is NEJLT looking for?
 
-As an executive editor for NEJLT, your task would be to help with:
+As an assistant editor for NEJLT, your task would be to help with:
 
 - finding and contacting suitable action editors when a new submission is made
 - identifying submissions that require attention from action editors and sending out reminders
