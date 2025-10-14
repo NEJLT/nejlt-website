@@ -1,6 +1,6 @@
 ---
 # Display name
-name: Marcel Bollmann
+name: NEJLT Admin
 
 # Username (this should match the folder name)
 author: admin
@@ -46,9 +46,9 @@ social:
 - icon: envelope
   icon_pack: fas
   link: 'mailto:marcel.bollmann@liu.se'  # For a direct email link, use "mailto:ld@itu.dk".
-- icon: twitter
-  icon_pack: fab
-  link: https://twitter.com/mmbollmann
+#- icon: twitter
+#  icon_pack: fab
+#  link: https://twitter.com/mmbollmann
 #- icon: google-scholar
 #  icon_pack: ai
 #  link: https://scholar.google.co.uk/citations?user=d8iwqa8AAAAJ
