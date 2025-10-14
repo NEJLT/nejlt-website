@@ -24,7 +24,7 @@ weight=20
 * Antske Fokkens, Vrije Universiteit Amsterdam
 * Hila Gonen, University of Washington
 * Yufang Hou, Interdisciplinary Transformation University Austria & IBM
-* Zhijing Jin, University of Toronto
+* Zhijing Jin, Max Planck Institute
 * Xiang Lorraine Li, University of Pittsburgh
 * Sasha Luccioni, Huggingface
 * Benjamin Marie
