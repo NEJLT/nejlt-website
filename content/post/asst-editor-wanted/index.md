@@ -29,7 +29,7 @@ draft: false
 
 ---
 
-**NEJLT, the Northern European Journal of Language Technology, is looking for one or more volunteers to act as assistant editor for the journal.**
+**NEJLT, the Northern European Journal of Language Technology, is looking for one or more volunteers to act as assistant editor(s) for the journal.**
 
 - - -
 
