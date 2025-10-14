@@ -46,7 +46,7 @@ As an assistant editor for NEJLT, your task would be to help with:
 - checking camera-ready versions before publication
 - advertising newly published papers on social media
 
-Finding and contacting suitable volunteers, particularly those that can take over a new submission as action editor, is currently the most time-consuming task and the journal’s biggest bottleneck.  All of this is currently handled by me ([Marcel Bollmann](/authors/mbollmann/)) in my role as the elected NEALT editor-in-chief, but after 21&nbsp;months of running the journal, it is clear to me that NEJLT will not work in its intended form without spreading the load across more people.  Therefore, I am looking for motivated volunteers who like to improve the journal’s operations together with me.
+Finding, contacting, and recruiting suitable volunteers, such as those who can take over a new submission as action editor, is currently the most time-consuming task and the journal’s biggest bottleneck.  All of this is currently handled by me ([Marcel Bollmann](/authors/mbollmann/)) in my role as the elected NEALT editor-in-chief, but after 21&nbsp;months of running the journal, it is clear to me that NEJLT will not work in its intended form without spreading the load across more people.  Therefore, I am looking for motivated volunteers who like to improve the journal’s operations together with me.
 
 <!-- I will of course continue to oversee and be responsible for NEJLT as well as assist in all of these tasks. -->
 
