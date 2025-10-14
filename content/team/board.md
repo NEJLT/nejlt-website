@@ -11,7 +11,6 @@ weight=20
 * Isabelle Augenstein, University of Copenhagen
 * Nikolaos Aletras, University of Sheffield
 * Fernando Alva-Manchego, Cardiff University
-* Francesco Barbieri
 * Rachel Bawden, Inria
 * Yonatan Belinkov, Technion
 * Emily M. Bender, University of Washington
@@ -21,8 +20,6 @@ weight=20
 * Miryam de Lhoneux, KU Leuven
 * Lucia Donatelli, Vrije Universiteit Amsterdam
 * Yanai Elazar, University of Washington
-* Angela Fan, Meta
-* Yang Feng, Chinese Academy of Sciences
 * Mark Fishel, University of Tartu
 * Antske Fokkens, Vrije Universiteit Amsterdam
 * Hila Gonen, University of Washington
@@ -38,5 +35,4 @@ weight=20
 * Vered Shwartz, University of British Columbia
 * Jörg Tiedemann, University of Helsinki
 * Emiel van Miltenburg, Tilburg University
-* Adina Williams, Meta
 * Steven R. Wilson, University of Michigan
