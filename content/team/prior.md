@@ -2,7 +2,7 @@
 widget = "blank"  # See https://sourcethemes.com/academic/docs/page-builder/
 headless = true  # This file represents a page section.
 active = true  # Activate this widget? true/false
-title = "Prior members"
+title = "Prior EiCs"
 weight=100
 +++
 
@@ -11,4 +11,4 @@ weight=100
  * Lars Ahrenberg, Editor-in-Chief, Linköping University; 2012-2013, 2014-2015
  * Mare Koit, Editor-in-Chief, Tartu University; 2006-2007, 2008-2009, 2010-2011
 
-The EiC position is appointed in two-year terms by the [NEALT](http://omilia.uio.no/nealt/) membership and board.
+The EiC position is appointed in two-year terms by the [NEALT](https://nealt-org.github.io/) membership and board.
