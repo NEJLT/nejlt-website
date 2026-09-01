@@ -20,6 +20,7 @@ weight=20
 * Lucia Donatelli, Vrije Universiteit Amsterdam
 * Antske Fokkens, Vrije Universiteit Amsterdam
 * Hila Gonen, University of British Columbia
+* Artur Kulmizev, University of Louvain
 * Xiang Lorraine Li, University of Pittsburgh
 * Sasha Luccioni, Huggingface
 * Benjamin Marie
