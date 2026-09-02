@@ -13,7 +13,7 @@ weight=20
 * Johannes Bjerva, Aalborg University
 * Verena Blaschke, LMU Munich
 * Andrew Caines, University of Cambridge
-* Christos Christodoulopoulos, Amazon
+* Christos Christodoulopoulos, Information Commissioner's Office, Edinburgh
 * Manuel R. Ciosici, University of Southern California
 * Daniel Hershcovich, University of Copenhagen
 * Miryam de Lhoneux, KU Leuven
