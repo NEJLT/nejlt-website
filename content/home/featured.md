@@ -1,7 +1,7 @@
 +++
 widget = "featured"
 headless = true  # This file represents a page section.
-active = false  # Activate this widget? true/false
+active = true  # Activate this widget? true/false
 weight = 10  # Order that this section will appear.
 
 title = "News"
@@ -9,7 +9,7 @@ subtitle = ""
 
 [content]
   page_type = "post"
-  count = 0
+  count = 1
   order = "desc"
 
 [content.filters]
