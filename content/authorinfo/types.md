@@ -31,10 +31,10 @@ Papers in this track present a new language resource. This could be a corpus, bu
 
 A position paper presents a challenge to conventional thinking or a futuristic new vision. It could open up a new area or novel technology, propose changes in existing research, or give a new set of ground rules.
 
-#### Survey Paper
+#### Survey paper
 
 A survey paper provides a structured overview of the literature to date on a specific topic that helps the reader understand the kinds of questions being asked about the topic, the various approaches that have been applied, how they relate to each other, and what further research areas they open up.
 
 
 The review forms used for each type are given on the [Review Process](/review/#forms) page.
-These paper types are originally from [COLING 2018](http://coling2018.org/paper-types/). 
+These paper types are originally from [COLING 2018](http://coling2018.org/paper-types/).

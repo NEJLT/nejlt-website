@@ -5,4 +5,4 @@ weight = 70
 title="Advertising and marketing"
 +++
 
-NEJLT does not accept advertising. NEJLT only communicates broad announcements to mailing list and those who have a pre-existing connection with the journal.
+NEJLT does not accept advertising. NEJLT only communicates broad announcements to mailing lists and those who have a pre-existing connection with the journal.
