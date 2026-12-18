@@ -17,6 +17,6 @@ If the investigation finds that the concern is valid, follow the appropriate COP
 
 The correspondent’s right to anonymity is respected, and their identity will not be revealed to the party facing concerns without the correspondent’s explicit permission.
 
-When the investigation is closed, the complainant will be informed of the action NEJLT takes. 
+When the investigation is closed, the complainant will be informed of the action NEJLT takes.
 
 NEJLT defers to the recommended [COPE processes on complaint handling](https://publicationethics.org/resources/discussion-documents/research-integrity-concerns).

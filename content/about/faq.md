@@ -8,7 +8,7 @@ weight=53
 
 • **How long is the reviewing turnaround?**
 
-The quickest time to a first decision is *about seven weeks*. We expect to give a first decision on 90% of papers *within twelve weeks*. Subsequent review rounds after correction will be quicker, as editors and reviewers are already allocated. We appreciate a rapid publication turnaround for good work.
+The time to a first decision has unfortunately gone up significantly since Summer 2026, due to a massively increased submission volume. We currently cannot make any promises or estimates as to the reviewing timeframe.
 
 • **How long does publication take?**
 
@@ -20,7 +20,7 @@ No, none. There are no submission or review costs either.
 
 • **Where is NEJLT indexed?**
 
-Google Scholar indexes the journal and its articles. All articles receive a global DOI. NEJLT is currently indexed in the ACL Anthology. NEJLT is also indexed in ResearchGate, DIVA, UFM, and NSD. We are specifically targetting applications to Scopus and Elsevier/SJR, as soon as the requirements are fulfilled. Applications are in preparation to Web of Science/Clarivate JCR, DBLP, and DOAJ. The majority of criteria are already fulfilled for all of these.
+Google Scholar indexes the journal and its articles. All articles receive a global DOI. NEJLT is currently indexed in the ACL Anthology. NEJLT is also indexed in ResearchGate, DIVA, UFM, NSD, and DOAJ. We are specifically targetting applications to Scopus and Elsevier/SJR, as soon as the requirements are fulfilled. Applications are in preparation to Web of Science/Clarivate JCR and DBLP. The majority of criteria are already fulfilled for all of these.
 
 • **Why is "Northern Europe" in the title?**
 

@@ -7,12 +7,12 @@ weight=10
 +++
 
 
-NEJLT publishes excellent research in the field of language technology, i.e. Natural Language Processing, Computational Linguistics, and related topics. Research on *any* natural language is invited.
+- NEJLT publishes excellent research in the field of language technology, i.e. natural language processing, computational linguistics, and related areas. Research on any natural language is invited.
 
-NEJLT invites both journal articles and academic letters.
+- NEJLT invites both journal articles and academic letters.
 
-The review philosophy of the journal is to provide constructive, helpful, timely feedback during the review process while seeking to minimise the impact of bias.
+- The review philosophy of the journal is to provide constructive, helpful, timely feedback during the review process while seeking to minimise the impact of bias.
 
-NEJLT is a global journal with global focus. 
+- NEJLT is a global journal with global focus.
 
-NEJLT accepts submissions continuously, with no specific time-limited calls.
+- NEJLT accepts submissions continuously, with no specific time-limited calls.
